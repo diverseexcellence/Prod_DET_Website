@@ -7,7 +7,7 @@ import PartnershipHandshake from './assets/PartnershipHandshake.jpg';
 import ArionnePhoto from './assets/ArionnePhotoEdited.png';
 import KevinPhoto from './assets/KevinPhotoEdited.png';
 import JohnathanPhoto from './assets/JohnathanPhotoEdited.png';
-import WebsterRossPhoto from './assets/WebsterRossPhoto.png';
+import MelvinClintonPhoto from './assets/MelvinClintonPhotoEdited.png';
 import SandipPhoto from './assets/SandipPhotoedited.png';
 import JillPhoto from './assets/JillPhotoEdited.png';
 import MichaelPhoto from './assets/MichaelGreyPhoto.png';
@@ -146,7 +146,6 @@ function App() {
     try { return sessionStorage.getItem('det_cs_ok') === '1'; } catch { return false; }
   });
   const [johnathanFlipped, setJohnathanFlipped] = useState(false);
-  const [websterFlipped, setWebsterFlipped] = useState(false);
   const [gemarFlipped, setGemarFlipped] = useState(false);
 
   useEffect(() => {
@@ -917,25 +916,25 @@ const AboutPage = () => (
               </div>
             </div>
 
-            {/* Webster Ross */}
+            {/* Melvin Clinton */}
             <div className="flip-card">
               <div className="flip-card-inner">
                 <div className="flip-card-front bg-white p-6 shadow-lg border-2 border-slate-200 text-center flex flex-col items-center justify-center">
                   <div className="w-32 h-32 bg-gradient-to-r from-purple-500 to-red-500 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg shadow-purple-500/50 flex-shrink-0">
-                    <img src={WebsterRossPhoto} alt="Webster Ross" className="w-full h-full object-cover rounded-full" />
+                    <img src={MelvinClintonPhoto} alt="Melvin Clinton" className="w-full h-full object-cover rounded-full" />
                   </div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-2">Webster Ross</h3>
-                  <p className="text-[#3B82F6] font-semibold mb-4 text-sm">Chief Technology Officer</p>
-                  <p className="text-slate-600 text-sm">With over 25 years of experience, specializes in architecting data-driven enterprise solutions and steering digital transformations on modern, secure cloud platforms.</p>
+                  <h3 className="text-xl font-bold text-slate-900 mb-2">Melvin Clinton</h3>
+                  <p className="text-[#3B82F6] font-semibold mb-4 text-sm">Client Account Executive</p>
+                  <p className="text-slate-600 text-sm">Seasoned IT executive with global enterprise leadership experience across application and data services, focused on client account management and delivery coordination.</p>
                 </div>
                 <div className="flip-card-back flip-back-purple p-6 shadow-lg flex flex-col items-center justify-center">
-                  <h3 className="text-xl font-bold text-white mb-1 text-center">Webster Ross</h3>
-                  <p className="text-purple-100 font-semibold text-sm mb-6 text-center">Chief Technology Officer</p>
+                  <h3 className="text-xl font-bold text-white mb-1 text-center">Melvin Clinton</h3>
+                  <p className="text-purple-100 font-semibold text-sm mb-6 text-center">Client Account Executive</p>
                   <div className="text-left w-full space-y-4">
                     <p className="text-white font-bold text-xs uppercase tracking-widest border-b border-purple-300 pb-2">Education</p>
                     <div className="space-y-4">
-                      <div><p className="text-white font-semibold text-sm">University at Buffalo</p><p className="text-purple-100 text-xs mt-0.5">B.S., Computer Engineering</p></div>
-                      <div><p className="text-white font-semibold text-sm">Columbia University</p><p className="text-purple-100 text-xs mt-0.5">M.S., Computer Engineering</p></div>
+                      <div><p className="text-white font-semibold text-sm">University of Detroit Mercy</p><p className="text-purple-100 text-xs mt-0.5">Master of Business Administration</p></div>
+                      <div><p className="text-white font-semibold text-sm">Eastern Michigan University</p><p className="text-purple-100 text-xs mt-0.5">B.B.A., Management</p></div>
                     </div>
                   </div>
                 </div>
