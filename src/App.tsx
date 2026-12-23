@@ -924,12 +924,12 @@ const AboutPage = () => (
                     <img src={MelvinClintonPhoto} alt="Melvin Clinton" className="w-full h-full object-cover rounded-full" />
                   </div>
                   <h3 className="text-xl font-bold text-slate-900 mb-2">Melvin Clinton</h3>
-                  <p className="text-[#3B82F6] font-semibold mb-4 text-sm">Client Account Executive</p>
+                  <p className="text-[#3B82F6] font-semibold mb-4 text-sm">VP, Account Management</p>
                   <p className="text-slate-600 text-sm">Seasoned IT executive with global enterprise leadership experience across application and data services, focused on client account management and delivery coordination.</p>
                 </div>
                 <div className="flip-card-back flip-back-purple p-6 shadow-lg flex flex-col items-center justify-center">
                   <h3 className="text-xl font-bold text-white mb-1 text-center">Melvin Clinton</h3>
-                  <p className="text-purple-100 font-semibold text-sm mb-6 text-center">Client Account Executive</p>
+                  <p className="text-purple-100 font-semibold text-sm mb-6 text-center">VP, Account Management</p>
                   <div className="text-left w-full space-y-4">
                     <p className="text-white font-bold text-xs uppercase tracking-widest border-b border-purple-300 pb-2">Education</p>
                     <div className="space-y-4">
